@@ -1,8 +1,10 @@
 ### News API
 
 The news API is based on nodeJS and is currently hosted on [Heroku](https://cyber-news-scrapr.herokuapp.com/news).
-and returns a set of news.
-The API goes to 'http://www.technewsworld.com/perl/section/cyber-security/' and scrape news from there.
+It returns a set of news in JSON format.
+The API goes to 'http://www.technewsworld.com/perl/section/cyber-security/' and scrapes the news from there.
+It returns an array of 10 news, then on the client side, a subset of this array is generated showing 3 random elements at all page loads.
+Hence, the news will always be different.
 Here is the [the link to the GIT that holds the API](https://github.com/jonathanmeguira/news-scraper)
 
 ### Rest of APIs

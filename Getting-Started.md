@@ -5,4 +5,4 @@
 1. [Install the angular-cli](https://github.com/angular/angular-cli#installation) version 1.0
 1. To Run the project: Download it from github, from the command line, navigate into the folder and run 'ng-serve'.
 1. Once the project is served, in your browser (chrome), go to localhost:4200 and you should see the project
-
+1. to login, you should use [these credentials](https://github.com/jonathanmeguira/selfOnBoard/wiki/Credentials-and-keys)

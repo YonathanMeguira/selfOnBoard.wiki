@@ -18,3 +18,7 @@ To be able to use it, make sure that the angular-cli.json contains
 To see how to use it, [go here](https://material.angularjs.org/latest/layout/introduction)
 * [Bootstrap 4.0](https://v4-alpha.getbootstrap.com/) => Used their [spacing classes](https://v4-alpha.getbootstrap.com/utilities/spacing/)
 * [Font Awesome](http://fontawesome.io/) for icons
+
+### JS Libraries
+***
+Occasional use of [Lodash](https://lodash.com/) is made for data manipulation

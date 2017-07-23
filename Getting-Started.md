@@ -1,4 +1,4 @@
-##How To run
+## How To run
 
 1.  Install node and Node Package Manager on your machine with version > 6.9 
 1. [Install Node and NPM](https://www.npmjs.com/get-npm) 
